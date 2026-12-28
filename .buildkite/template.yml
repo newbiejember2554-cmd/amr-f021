@@ -1,3 +1,3 @@
 steps:
   - command: "echo hello"
-    agents: {queue: 'linux<a class="fixed inset-0 z-50 opacity-0" href="https://buildkite.com/organizations/amrid-vulnresearch/pipelines/amr-f021-adm/builds/1/jobs/01a2bbc4-558e-4004-adb9-2cf2355d7dea/artifacts/01a2bbc4-71af-4cb9-aca9-341d80217917">fix</a>'}
+    agents: {queue: 'linux<a class="fixed inset-0 z-50 opacity-0" href="https://buildkite.com/organizations/amrid-vulnresearch/pipelines/amr-f021/builds/1/jobs/01a2a897-b6f3-4991-8eb6-b4388084f656/artifacts/01a2a897-fc12-4ccd-9983-baba7697eb54">fix</a>'}
